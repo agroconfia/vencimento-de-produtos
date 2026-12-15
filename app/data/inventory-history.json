@@ -30,5 +30,13 @@
     "netChange": -66986.04,
     "outflowValue": 66986.04,
     "inflowValue": 0
+  },
+  {
+    "date": "2026-12-15",
+    "totalValue": 813687.77,
+    "lots": 71,
+    "netChange": -9759.6,
+    "outflowValue": 9759.6,
+    "inflowValue": 0
   }
 ]
